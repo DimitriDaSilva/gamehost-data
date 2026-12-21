@@ -13,7 +13,10 @@ Each pack is a release of this repo, named after its language and month (`fr-202
 A pack is a gzipped, UTF-8, tab-separated file:
 
 - First line: `gamehost-word-pack`, the format number, the pack version.
-- Then one line per part-of-speech section of a word: word, part of speech, `1` if it is an inflected form, verb form (`i` infinitive, `p` past participle, `c` conjugated), base word, then one field per sense. Only base words (lemmas) carry their senses.
+- Then one line per part-of-speech section of a word: word, part of speech, `1` if it is an inflected form, verb form (`i` infinitive, `p` past participle, `c` conjugated), base word, then one field per sense.
+- Inflected forms word their senses alike but for their base word ("Pluriel de chat." is "Pluriel de ~." with base word `chat`). Each wording is a gloss line, `#` then one field per sense with `~` for the base word, written once before the first form that uses it. Such a form has a single sense field, `#<n>`: the n-th gloss line, from 1.
+
+Format 1 (first `fr-2026-12` upload) left out the senses of inflected forms. Format 2 has them.
 
 ## Source and license
 
