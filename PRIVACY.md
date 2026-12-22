@@ -20,10 +20,21 @@ A copy of your sessions and preferences stays on your device, so the app works o
 
 At [Supabase](https://supabase.com/privacy), which hosts the database, in the European Union (Paris, France). A backup may be made before a change to the database.
 
+### Other services
+
+- **Word check**: when you check a word without a downloaded word pack, the word is sent to [Wiktionnaire](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy) (Wikimedia Foundation), which also sees your IP address. With a word pack, the check stays on your device. Word packs are downloaded from [GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement), which sees your IP address too.
+- **Voice input**: when you tap a microphone button, your phone's speech recognition service turns what you say into text. Depending on your phone and its settings, the audio may be sent to the company that provides it, such as Google or Apple, under its own privacy policy. GameHost doesn't record or keep the audio.
+
+Your account details are not sent to these services.
+
 ### How to delete it
 
 - **A session**: delete it in the app. It disappears from your devices at their next sync, and is erased from the database after about 30 days, when one of your devices syncs.
 - **Everything**: in the app, Settings → Account → Delete account. Your account, sessions and preferences are deleted from the database right away, and the app's data is erased from the device you use. Your other devices are signed out the next time they connect, but keep their copy until you uninstall the app or another account signs in.
+
+### Contact
+
+For any question or request about your data: [dimitri.gomes.da.silva@gmail.com](mailto:dimitri.gomes.da.silva@gmail.com).
 
 Last updated: 22 December 2026.
 
@@ -45,9 +56,20 @@ Une copie de vos parties et préférences reste sur votre appareil, pour que l�
 
 Chez [Supabase](https://supabase.com/privacy), qui héberge la base de données, dans l’Union européenne (Paris, France). Une sauvegarde peut être faite avant une modification de la base de données.
 
+### Autres services
+
+- **Vérification des mots** : quand vous vérifiez un mot sans pack de mots téléchargé, le mot est envoyé au [Wiktionnaire](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy/fr) (Wikimedia Foundation), qui voit aussi votre adresse IP. Avec un pack de mots, la vérification reste sur votre appareil. Les packs de mots sont téléchargés depuis [GitHub](https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement), qui voit aussi votre adresse IP.
+- **Saisie vocale** : quand vous touchez un bouton micro, le service de reconnaissance vocale de votre téléphone transforme vos paroles en texte. Selon votre téléphone et ses réglages, l’audio peut être envoyé à l’entreprise qui le fournit, comme Google ou Apple, selon sa propre politique de confidentialité. GameHost n’enregistre pas et ne conserve pas l’audio.
+
+Les informations de votre compte ne sont pas envoyées à ces services.
+
 ### Comment les supprimer
 
 - **Une partie** : supprimez-la dans l’application. Elle disparaît de vos appareils à leur prochaine synchronisation, et elle est effacée de la base de données au bout de 30 jours environ, quand un de vos appareils se synchronise.
 - **Tout** : dans l’application, Réglages → Compte → Supprimer le compte. Votre compte, vos parties et vos préférences sont supprimés aussitôt de la base de données, et les données de l’application sont effacées de l’appareil utilisé. Vos autres appareils sont déconnectés à leur prochaine connexion, mais gardent leur copie jusqu’à ce que vous désinstalliez l’application ou qu’un autre compte s’y connecte.
+
+### Contact
+
+Pour toute question ou demande sur vos données : [dimitri.gomes.da.silva@gmail.com](mailto:dimitri.gomes.da.silva@gmail.com).
 
 Dernière mise à jour : 22 décembre 2026.
