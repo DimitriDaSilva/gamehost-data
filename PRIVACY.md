@@ -23,6 +23,7 @@ At [Supabase](https://supabase.com/privacy), which hosts the database, in the Eu
 ### Other services
 
 - **Word check**: when you check a word without a downloaded word pack, the word is sent to [Wiktionnaire](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy) (Wikimedia Foundation), which also sees your IP address. With a word pack, the check stays on your device. Word packs are downloaded from [GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement), which sees your IP address too.
+- **Game search**: when you type a game's name for a new game, what you type and the app's language are sent to [The Board Game DB](https://theboardgamedb.com) to suggest games. It also sees your IP address.
 - **Voice input**: when you tap a microphone button, your phone's speech recognition service turns what you say into text. Depending on your phone and its settings, the audio may be sent to the company that provides it, such as Google or Apple, under its own privacy policy. GameHost doesn't record or keep the audio.
 
 Your account details are not sent to these services.
@@ -59,6 +60,7 @@ Chez [Supabase](https://supabase.com/privacy), qui héberge la base de données,
 ### Autres services
 
 - **Vérification des mots** : quand vous vérifiez un mot sans pack de mots téléchargé, le mot est envoyé au [Wiktionnaire](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy/fr) (Wikimedia Foundation), qui voit aussi votre adresse IP. Avec un pack de mots, la vérification reste sur votre appareil. Les packs de mots sont téléchargés depuis [GitHub](https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement), qui voit aussi votre adresse IP.
+- **Recherche de jeux** : quand vous tapez le nom d’un jeu pour une nouvelle partie, le texte tapé et la langue de l’application sont envoyés à [The Board Game DB](https://theboardgamedb.com) pour suggérer des jeux. Ce service voit aussi votre adresse IP.
 - **Saisie vocale** : quand vous touchez un bouton micro, le service de reconnaissance vocale de votre téléphone transforme vos paroles en texte. Selon votre téléphone et ses réglages, l’audio peut être envoyé à l’entreprise qui le fournit, comme Google ou Apple, selon sa propre politique de confidentialité. GameHost n’enregistre pas et ne conserve pas l’audio.
 
 Les informations de votre compte ne sont pas envoyées à ces services.
