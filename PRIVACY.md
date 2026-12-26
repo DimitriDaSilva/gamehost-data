@@ -16,6 +16,10 @@ It is used only to run the app. It is not sold or shared, and there are no ads o
 
 A copy of your sessions and preferences stays on your device, so the app works offline. It stays there after you sign out, until another account signs in on that device or the app is uninstalled.
 
+### Shared results
+
+When you tap Share result, GameHost puts an image of the final result online (game, date, player names and scores). Anyone who has its QR code or link can open it, without an account. The image is deleted after 7 days, or when you delete the game or your account. Deletion can take up to a day more.
+
 ### Where
 
 At [Supabase](https://supabase.com/privacy), which hosts the database, in the European Union (Paris, France). A backup may be made before a change to the database.
@@ -37,7 +41,7 @@ Your account details are not sent to these services.
 
 For any question or request about your data: [dimitri.gomes.da.silva@gmail.com](mailto:dimitri.gomes.da.silva@gmail.com).
 
-Last updated: 22 December 2026.
+Last updated: 26 December 2026.
 
 ## Français
 
@@ -52,6 +56,10 @@ GameHost accompagne vos soirées jeux de société. L’application demande un c
 Ces données servent uniquement à faire fonctionner l’application. Elles ne sont ni vendues ni partagées, et il n’y a ni publicité ni traceur.
 
 Une copie de vos parties et préférences reste sur votre appareil, pour que l’application fonctionne hors ligne. Elle y reste après votre déconnexion, jusqu’à ce qu’un autre compte se connecte sur cet appareil ou que l’application soit désinstallée.
+
+### Résultats partagés
+
+Quand vous touchez « Partager le résultat », GameHost met en ligne une image du résultat final (jeu, date, noms et scores des joueurs). Toute personne qui a le QR code ou le lien peut l’ouvrir, sans compte. L’image est supprimée au bout de 7 jours, ou quand vous supprimez la partie ou votre compte. La suppression peut prendre jusqu’à un jour de plus.
 
 ### Où
 
@@ -74,4 +82,4 @@ Les informations de votre compte ne sont pas envoyées à ces services.
 
 Pour toute question ou demande sur vos données : [dimitri.gomes.da.silva@gmail.com](mailto:dimitri.gomes.da.silva@gmail.com).
 
-Dernière mise à jour : 22 décembre 2026.
+Dernière mise à jour : 26 décembre 2026.
